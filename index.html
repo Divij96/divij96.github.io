@@ -8,17 +8,17 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Divij Grover | Robotics Systems Engineer">
   <meta property="og:description" content="Precision motion control, physical AI, and industrial robotics. Selected engineering projects, publications, and CV.">
+  <link rel="canonical" href="https://divij96.github.io/">
   <title>Divij Grover | Robotics Systems Engineer</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
-  <script src="videos.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="./">Divij Grover</a>
     <nav aria-label="Main navigation">
-      <a href="#ace">Project Ace</a>
+      <a href="#work">Selected work</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
     </nav>
@@ -26,13 +26,13 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="name">
-      <div class="hero-title">
-        <p class="label location">Zürich, Switzerland</p>
+    <section class="wrap home-intro" aria-labelledby="name">
+      <div>
+        <p class="label">Zürich, Switzerland</p>
         <h1 id="name">Divij Grover</h1>
       </div>
-      <div class="hero-copy">
-        <p class="intro">I’m a robotics engineer working across mechanical design and control software. I enjoy projects where I can help shape how a machine is built, how it moves, and how we test it.</p>
+      <div class="intro-copy">
+        <p>I’m a robotics engineer working across mechanical design and control software. I enjoy projects where I can help shape how a machine is built, how it moves, and how we test it.</p>
         <div class="actions">
           <a class="button button-primary" href="assets/Divij_Grover_CV.pdf" download>Download CV</a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/divij-grover-24a32211b/">LinkedIn</a>
@@ -40,98 +40,32 @@
       </div>
     </section>
 
-    <section class="feature" id="ace" aria-labelledby="ace-title">
-      <div class="wrap feature-inner">
-        <header class="feature-header">
-          <div>
-            <p class="label">Sony AI / Sony Research · 2022–2026</p>
-            <h2 id="ace-title">Project Ace</h2>
-          </div>
-          <div>
-            <p class="feature-lede">An autonomous table tennis robot featured on the cover of <em>Nature</em>. In follow-up matches, Ace beat ranked professionals including Olympic silver medallist Miu Hirano.</p>
-            <div class="feature-links">
-              <a class="text-link" href="https://doi.org/10.1038/s41586-026-10338-5">Nature paper</a>
-              <a class="text-link" href="https://ace.ai.sony/">Sony AI project</a>
-            </div>
-          </div>
-        </header>
-
-        <div class="video-gallery" role="group" aria-label="Project Ace videos">
-          <div class="video-feature">
-            <div class="video-stage" id="ace-player">
-              <a class="video-poster" href="https://www.youtube.com/watch?v=8AGAnb4-HbM" aria-label="Play Ace vs. Miu Hirano">
-                <img src="assets/ace-hirano.webp" width="1280" height="720" alt="">
-                <span class="play-icon" aria-hidden="true"></span>
-              </a>
-            </div>
-            <div class="video-caption">
-              <div>
-                <h3 id="video-title">Ace vs. Miu Hirano</h3>
-                <p id="video-description">Highlights from the April 2026 matches against the two-time Olympic silver medallist.</p>
-              </div>
-              <a class="text-link video-source" href="https://www.youtube.com/watch?v=8AGAnb4-HbM">Watch on YouTube</a>
-            </div>
-          </div>
-
-          <div class="clip-list">
-            <h3>Ace on video</h3>
-            <a class="clip" href="https://www.youtube.com/watch?v=8AGAnb4-HbM" aria-current="true"
-               data-src="https://242443477.fs1.hubspotusercontent-na2.net/hubfs/242443477/video_assets/355076099772/inherited/web_optimized.mp4"
-               data-description="Highlights from the April 2026 matches against the two-time Olympic silver medallist.">
-              <img src="assets/ace-hirano.webp" width="1280" height="720" alt="">
-              <span><span class="clip-title">Ace vs. Miu Hirano</span><span class="clip-type">Match highlights</span></span>
-            </a>
-            <a class="clip" href="https://www.youtube.com/watch?v=FrGq8ltb-_E"
-               data-src="https://ace.ai.sony/hubfs/ACE%20Landing%20Page%202026/Video/SonyAI_Ace_Titles_FullHD_19March2026-1.mp4"
-               data-description="Sony AI’s short film follows the team from early prototypes to professional-level play.">
-              <img src="assets/ace-film.webp" width="480" height="270" alt="" loading="lazy">
-              <span><span class="clip-title">Project Ace</span><span class="clip-type">Short film</span></span>
-            </a>
-            <a class="clip" href="https://www.youtube.com/watch?v=v2oHz0clWqw"
-               data-embed="https://www.youtube-nocookie.com/embed/v2oHz0clWqw"
-               data-description="A closer look at how Ace plans and executes serves with different spin and placement.">
-              <img src="assets/ace-explainer.webp" width="480" height="270" alt="" loading="lazy">
-              <span><span class="clip-title">How Ace Plans a Serve</span><span class="clip-type">Technical explainer</span></span>
-            </a>
-          </div>
+    <section class="wrap work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <article class="work-feature" id="ace" aria-labelledby="work-ace-title">
+        <div class="work-feature-copy">
+          <p class="label">Sony AI / Sony Research</p>
+          <h3 id="work-ace-title">Project Ace</h3>
+          <p>I led the redesign of arm and support components and developed serve-generation software for Ace, the autonomous table tennis robot featured on the cover of <em>Nature</em>.</p>
+          <a class="button button-primary" href="ace/" aria-label="View Project Ace">View project</a>
         </div>
-
-        <div class="project-details">
-          <figure class="project-figure">
-            <img src="assets/ace-serve.webp" alt="A sequence of ball positions traces a side-spin serve from Ace’s racket across the table." width="1131" height="834" loading="lazy">
-            <figcaption>
-              <span>Ace executing a high side-spin serve.</span>
-              <span><a href="https://arxiv.org/html/2607.06989v3">Torrente et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
-            </figcaption>
-          </figure>
-          <div class="feature-details">
-            <h3 class="detail-title">My contributions</h3>
-            <article>
-              <h4>Arm and support structures</h4>
-              <p>I led topology optimization for four components and took the redesign through manufacturing handoff and testing. The parts weighed 4.9 kg less after the redesign.</p>
-            </article>
-            <article>
-              <h4>Serve generation</h4>
-              <p>I developed software to generate and test serves in simulation before running them on the robot. <a href="https://arxiv.org/abs/2607.06989">Serve-planning paper</a></p>
-            </article>
-            <article>
-              <h4>Motion-capture validation</h4>
-              <p>I set up motion-capture tools in Zurich and Tokyo so engineers at both sites could compare planned motion with the robot’s actual movement.</p>
-            </article>
-          </div>
+        <div class="work-image">
+          <img src="assets/ace-serve.webp" alt="Ball positions trace a curved serve from Ace’s racket across the table." width="1131" height="834">
+          <p class="image-credit"><a href="https://arxiv.org/html/2607.06989v3">Torrente et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped</p>
         </div>
+      </article>
 
-        <div class="follow-up">
-          <h3>After the <em>Nature</em> paper</h3>
-          <div>
-            <p>The team tested potential serves against a range of simulated tosses, and more of those serves held up on the real robot. Shots from stronger opponents also informed rally training, including when Ace should start moving into position.</p>
-            <a class="text-link" href="https://ai.sony/archive/what-happened-after-the-nature-paper-ace-vs.-professional-players">Read Sony AI’s follow-up</a>
-          </div>
+      <article class="work-secondary">
+        <div>
+          <p class="label">Master’s thesis · 2024</p>
+          <h3>Robot design and learned control</h3>
+          <p>I explored how a robot’s mechanical design and its control policy can be optimized together.</p>
         </div>
-      </div>
+        <a class="text-link" href="https://github.com/Divij96/learning-based-control-design-optimization">View thesis code</a>
+      </article>
     </section>
 
-    <section class="wrap content-section experience" id="experience" aria-labelledby="experience-title">
+    <section class="wrap section-row" id="experience" aria-labelledby="experience-title">
       <div class="section-title">
         <h2 id="experience-title">Experience</h2>
       </div>
@@ -163,22 +97,20 @@
       </ol>
     </section>
 
-    <section class="research" id="publications" aria-labelledby="publications-title">
-      <div class="wrap content-section research-inner">
-        <div class="section-title">
-          <h2 id="publications-title">Publications</h2>
-          <a class="text-link" href="https://scholar.google.com/citations?user=92Xrv9YAAAAJ">Google Scholar</a>
-        </div>
-        <ul class="papers">
-          <li><span class="label">Nature · 2026</span><a href="https://doi.org/10.1038/s41586-026-10338-5">Outplaying elite table tennis players with an autonomous robot</a></li>
-          <li><span class="label">IEEE Robotics and Automation Letters · 2026</span><a href="https://arxiv.org/abs/2607.06989">Ace! Motion Planning of Professional-Level Table Tennis Serves with a Robot Arm</a></li>
-          <li><span class="label">arXiv preprint · 2026</span><a href="https://arxiv.org/abs/2606.26643">Hardware Design for Table Tennis Robot Capable of Beating Professional Players</a></li>
-          <li><span class="label">IFAC-PapersOnLine · 2023</span><a href="https://doi.org/10.1016/j.ifacol.2023.10.1279">Tactile Exploration Using Unified Force–Impedance Control</a></li>
-        </ul>
+    <section class="wrap section-row" id="publications" aria-labelledby="publications-title">
+      <div class="section-title">
+        <h2 id="publications-title">Publications</h2>
+        <a class="text-link" href="https://scholar.google.com/citations?user=92Xrv9YAAAAJ">Google Scholar</a>
       </div>
+      <ul class="papers">
+        <li><span class="label">Nature · 2026</span><a href="https://doi.org/10.1038/s41586-026-10338-5">Outplaying elite table tennis players with an autonomous robot</a></li>
+        <li><span class="label">IEEE Robotics and Automation Letters · 2026</span><a href="https://arxiv.org/abs/2607.06989">Ace! Motion Planning of Professional-Level Table Tennis Serves with a Robot Arm</a></li>
+        <li><span class="label">arXiv preprint · 2026</span><a href="https://arxiv.org/abs/2606.26643">Hardware Design for Table Tennis Robot Capable of Beating Professional Players</a></li>
+        <li><span class="label">IFAC-PapersOnLine · 2023</span><a href="https://doi.org/10.1016/j.ifacol.2023.10.1279">Tactile Exploration Using Unified Force–Impedance Control</a></li>
+      </ul>
     </section>
 
-    <section class="wrap content-section education" aria-labelledby="education-title">
+    <section class="wrap section-row" aria-labelledby="education-title">
       <div class="section-title">
         <h2 id="education-title">Education</h2>
       </div>
@@ -186,8 +118,6 @@
         <article>
           <p class="label">Technical University of Munich · 2024</p>
           <h3>M.Sc. Mechatronics &amp; Robotics</h3>
-          <p>Explored how robot design and learned control policies can be optimized together.</p>
-          <a class="text-link" href="https://github.com/Divij96/learning-based-control-design-optimization">View thesis code</a>
         </article>
         <article>
           <p class="label">Technical University of Munich · 2021</p>
